@@ -54,7 +54,7 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 				name: "地平线",
                 artist: "苏打绿",
                 url: "/assets/music/苏打绿-地平线.mp3",
-                cover: "/assets/music/cover/109951169585655912.webp",
+                cover: "/assets/music/cover/地平线-封面.webp",
                  lrc: "/assets/music/地平线 (苏打绿版)-苏打绿-歌词.lrc",
 			},
 		],
