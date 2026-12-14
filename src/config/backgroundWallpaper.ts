@@ -83,13 +83,6 @@ typewriter: {
     deleteSpeed: 50,
     pauseTime: 2000,
 },
-    subtitleSize: "1.2rem",
-    typewriter: {
-        enable: false,
-        speed: 100,
-        deleteSpeed: 50,
-        pauseTime: 2000,
-    },
     linksEnable: false,
     links: [],
 },
