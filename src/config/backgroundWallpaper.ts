@@ -69,81 +69,25 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 多视频播放模式："order" 顺序循环，"random" 随机切换（仅当 playerUrl 为数组时生效）
 		playerMode: "random",
 		// 主页横幅文字
-		
 homeText: {
-    // 是否启用主页横幅文字
     enable: true,
-
-    // 主页横幅主标题
     title: "and then we…",
-
-    // 主标题字体大小
     titleSize: "4.5rem",
-
-    // 主页横幅副标题
     subtitle: [
         "Cook a little. Move a little.",
         "Notice something. Think about it later.",
     ],
-
-    // 副标题字体大小
     subtitleSize: "1.2rem",
-
     typewriter: {
-        // 关闭打字机效果，避免品牌文案不断切换
         enable: false,
         speed: 100,
         deleteSpeed: 50,
         pauseTime: 2000,
     },
-
     linksEnable: false,
     links: [],
 },
-
-			// 主页横幅副标题字体大小
-			subtitleSize: "1.5rem",
-			typewriter: {
-				// 是否启用打字机效果
-				// 打字机开启 → 循环显示所有副标题
-				// 打字机关闭 → 每次刷新随机显示一条副标题
-				enable: true,
-				// 打字速度（毫秒）
-				speed: 100,
-				// 删除速度（毫秒）
-				deleteSpeed: 50,
-				// 完全显示后的暂停时间（毫秒）
-				pauseTime: 2000,
-			},
-			// 是否显示标题下方的链接图标
-			linksEnable: true,
-			// 首页横幅标题下方的链接图标（可选，支持 showName 显示文字）
-			// 图标支持 Iconify 格式：fa7-brands:github、fa7-solid:envelope、mdi:rss 等
-			links: [
-				{
-					name: "GitHub",
-					icon: "fa7-brands:github",
-					url: "https://github.com/CuteLeaf/Firefly",
-					showName: true,
-				},
-				{
-					name: "Email",
-					icon: "fa7-solid:envelope",
-					url: "mailto:xiaye@msn.com",
-				},
-				{
-					name: "Sponsor",
-					icon: "material-symbols:favorite",
-					url: "https://blog.cuteleaf.cn/sponsor/",
-				},
-				{
-					name: "RSS",
-					icon: "fa7-solid:rss",
-					url: "/rss/",
-				},
-			],
-		},
-		// 壁纸轮播配置，横幅壁纸和全屏壁纸共享，仅在配置多张图片时生效
+// 壁纸轮播配置，横幅壁纸和全屏壁纸共享，仅在配置多张图片时生效
 		carousel: {
 			// 是否启用壁纸轮播；关闭时保持每次刷新随机显示一张
 			enable: false,
