@@ -183,42 +183,40 @@ export type Category = {
 	url: string;
 };
 
+
 export async function getCategoryList(): Promise<Category[]> {
+	const categoryNames: Record<string, string> = {
+		cook: "Cook",
+		move: "Move",
+		notice: "Notice",
+		reflect: "Reflect",
+	};
+
 	const allBlogPosts = await getCollection<"posts">("posts", ({ data }) => {
 		return import.meta.env.PROD ? data.draft !== true : true;
 	});
-	const count: { [key: string]: number } = {};
-	allBlogPosts.forEach((post: { data: { category: string | null } }) => {
-		if (!post.data.category) {
-			const ucKey = i18n(I18nKey.uncategorized);
-			count[ucKey] = count[ucKey] ? count[ucKey] + 1 : 1;
-			return;
+
+	const count: Record<string, number> = {
+		cook: 0,
+		move: 0,
+		notice: 0,
+		reflect: 0,
+	};
+
+	allBlogPosts.forEach((post) => {
+		const category = post.data.category?.trim().toLowerCase();
+		if (category && category in count) {
+			count[category]++;
 		}
-
-		const categoryName =
-			typeof post.data.category === "string"
-				? post.data.category.trim()
-				: String(post.data.category).trim();
-
-		count[categoryName] = count[categoryName] ? count[categoryName] + 1 : 1;
 	});
 
-	const lst = Object.keys(count).sort((a, b) => {
-		return (
-			count[b] - count[a] || a.toLowerCase().localeCompare(b.toLowerCase())
-		);
-	});
-
-	const ret: Category[] = [];
-	for (const c of lst) {
-		ret.push({
-			name: c,
-			count: count[c],
-			url: getCategoryUrl(c),
-		});
-	}
-	return ret;
+	return Object.entries(categoryNames).map(([slug, name]) => ({
+		name,
+		count: count[slug],
+		url: getCategoryUrl(slug),
+	}));
 }
+
 
 /**
  * 对标题进行分词，支持中英文混合
