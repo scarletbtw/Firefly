@@ -69,7 +69,11 @@ const postsCollection: ContentCollection<PostData> = defineCollection({
 		description: z.string().optional().default(""),
 		image: z.string().optional().default(""),
 		tags: z.array(z.string()).optional().default([]),
-		category: z.string().optional().nullable().default(""),
+		category: z
+        .enum(["cook", "move", "notice", "reflect"])
+        .nullable()
+        .optional()
+        .default(null),
 		lang: z.string().optional().default(""),
 		pinned: z.boolean().optional().default(false),
 		author: z.string().optional().default(""),
