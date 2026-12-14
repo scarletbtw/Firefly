@@ -53,7 +53,7 @@ homeText: {
     title: "and then we…",
     titleSize: "4.5rem",
     subtitle: [
-    "Cook a little. Move a little. Notice something. Think about it later.",
+    "Taste a little. Move a little. Notice something. Think about it later.",
 ],
 subtitleSize: "1.2rem",
 typewriter: {
