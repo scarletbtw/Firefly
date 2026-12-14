@@ -42,29 +42,20 @@ const pages = resolvePageToggles({
 
 export const siteConfig: SiteConfig = {
 	// 站点标题
-	title: "And Then?",
+	title: "odds & ends",
 
 	// 站点副标题
-	subtitle: "If not....",
+	subtitle: "Bits of life, bytes of me.",
 
 	// 站点 URL
-	site_url: "https://firefly.cuteleaf.cn",
+	site_url: "https://scarletbtw.pages.dev",
 
 	// 站点描述
 	description:
-		"More and more words",
-
+		"Taste a little. Move a little. Notice something. Think about it later.",
+	
 	// 站点关键词
-	keywords: [
-		"Firefly",
-		"Fuwari",
-		"Astro",
-		"ACGN",
-		"博客",
-		"技术博客",
-		"静态博客",
-	],
-
+    keywords: [],
 	// 主题色
 themeColor: {
     hue: 205,
@@ -114,7 +105,7 @@ themeColor: {
 			alt: "🍀",
 		},
 		// 导航栏标题
-		title: "And then?",
+		title: "odds & ends",
 		// 全宽导航栏，导航栏是否占满屏幕宽度
 		widthFull: false,
 		// 导航菜单对齐方式，left：左对齐，center：居中
