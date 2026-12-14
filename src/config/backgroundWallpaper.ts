@@ -36,8 +36,8 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 	 * ],
 	 */
 	src: {
-    desktop: "assets/images/首页bannerwbp.webp",
-    mobile: "assets/images/首页bannerwbp.webp",
+    desktop: "/assets/images/首页bannerwbp.webp",
+    mobile: "/assets/images/首页bannerwbp.webp",
 
     playerUrl: "https://bed.twoleaf.cn/file/1785658612716_firefly.mp4",
 },
